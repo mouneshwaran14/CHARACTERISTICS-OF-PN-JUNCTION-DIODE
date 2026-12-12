@@ -40,13 +40,48 @@ Note the corresponding current reading in Ammeter.
 4. Plot a graph taking the voltage (V) on X-axis and current (I) on Y-axis
 ## Tabulation :
 
+
+
+
+
+
+
+
 <img width="774" height="917" alt="image" src="https://github.com/user-attachments/assets/67d0411e-60f8-422e-9846-34e1a2a3d568" />
 
 
+
+
+
+
+
+
+
+
 ## Model Graph:
+
+
+
+
+
+
+
+
 <img width="436" height="280" alt="image" src="https://github.com/user-attachments/assets/35837165-c967-457c-aadf-efd2dfd31abc" />
 
 
 ## Result:
+
+
+
 <img width="581" height="552" alt="Forward bias" src="https://github.com/user-attachments/assets/fb0d880d-99d0-463d-a57b-692aae1710be" />
+
+
+
+
+
+
+
+
+
 <img width="578" height="551" alt="reverse bias" src="https://github.com/user-attachments/assets/0ddbe748-5911-4e68-a874-f03ffc53fef2" />
